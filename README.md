@@ -1,0 +1,31 @@
+# Metrónomo de canción de autor
+
+Metrónomo web por estilos para componer, estudiar y tocar canción de autor de todos los tiempos: de la trova y la chanson al folk, la bossa y el pop acústico de hoy. Funciona en el navegador y se puede instalar como app (sin conexión).
+
+**Web:** https://rvillalba1983.github.io/metronomo-cancion-autor/
+Hermano de: [Metrónomo flamenco](https://rvillalba1983.github.io/metronomo-flamenco/)
+
+## Qué hace
+
+- **Estilos:** balada, folk, vals, 6/8, pop acústico, rumba de autor, bossa nova, shuffle y blues; además balada 12/8, zamba, chacarera, trova y bolero, milonga, chanson, folk de pisotón, country y Travis, medio tiempo y contratiempo (reggae); y habanera, marcha y protesta, cueca, pasodoble y copla y jota.
+- **Marcajes** por estilo: para estudiar, con voz (acompañar sin tapar la letra) y con banda. En todos hay además «Clic: solo el pulso», «Solo cajón» y «Golpes en la tapa».
+- **Tempo en bpm estándar**, como cualquier metrónomo: negra en 4/4, 3/4 y 2/4; blanca en la rumba; negra con puntillo en 6/8 y 12/8 (la figura sale junto al número).
+- **Instrumentos:** rasgueo ↓, rasgueo ↑, rasgueo apagado, bordón y bordón alterno (guitarra en Mi menor, medio apagada), golpe en la tapa, bombo, caja, aro, escobillas, charles, cajón grave y agudo, shaker, pandereta, palmas y chasquidos. Cada uno se puede cambiar por una grabación propia.
+- **Tus marcajes** (editor sobre la rejilla), **secuencias por minutos** con plantillas (calentamiento, subida, escalera, compás en silencio, canción con estrofa y estribillo, estructura completa con banda), **modo visual**, cuenta de entrada, retraso para Bluetooth y control desde la pantalla bloqueada.
+
+## Añadir un instrumento
+
+1. En `js/sonidos.js`: su función de síntesis, añadirla a `SINTES`, su volumen en `volumenes` y una línea en `CATALOGO` (id, nombre, familia, largo).
+2. Ya está: las filas del compás, el editor de marcajes, «Tus sonidos» y el filtro por instrumento lo leen del catálogo.
+
+## Añadir un estilo
+
+En `js/marcajes.js`: `const miEstilo = E('miEstilo', pulsos, subdivision, [ ...marcajes ])`, añadirlo a `FlamencoMarcajes` y su ficha en `info` (nombre, grupo, cuenta, bpm y, si el tiempo no es la negra, `pulsosPorTiempo` y `tiempo`).
+
+## Supabase
+
+Comparte proyecto con el Metrónomo flamenco y el latino (y con Siguiente Capítulo: nunca se toca `auth.users`). Cada fila lleva su `web` (`supabase/webs.sql`); esta web usa `web = 'autor'`. Mientras ese SQL no esté ejecutado, esta web guarda todo en el navegador. Los SQL de `supabase/` son copia de los del flamenco y ya están ejecutados; el único nuevo es `webs.sql`.
+
+## Estructura
+
+Mismo código que el metrónomo flamenco (scripts clásicos; los objetos globales siguen llamándose `FlamencoSonidos`, `FlamencoMarcajes`, `FlamencoMotor`). `index.html` carga los recursos con `?v=N`: súbelo al cambiar JS o CSS. Claves de navegador con prefijo `metronomo-autor:` y cachés del service worker con prefijo `autor-` (el dominio es el mismo que el del flamenco).

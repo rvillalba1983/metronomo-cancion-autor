@@ -1,0 +1,19 @@
+{
+  "name": "Metrónomo de canción de autor",
+  "short_name": "Autor",
+  "description": "Metrónomo de canción de autor por estilos: rasgueos, bordones, cajón, batería y percusión de mano, marcajes propios y secuencias por minutos.",
+  "lang": "es",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F5EFE4",
+  "theme_color": "#14161D",
+  "categories": ["music", "education"],
+  "icons": [
+    { "src": "img/iconos/icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "img/iconos/icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "img/iconos/icono-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

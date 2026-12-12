@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <linearGradient id="foco" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE6AE" stop-opacity=".0"/>
+      <stop offset=".35" stop-color="#FFE6AE" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#FFE6AE" stop-opacity=".34"/>
+    </linearGradient>
+    <radialGradient id="charco" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FFE3A3" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#FFE3A3" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tabla" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5A3622"/><stop offset="1" stop-color="#2E1C13"/>
+    </linearGradient>
+    <linearGradient id="caja" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D08A43"/><stop offset="1" stop-color="#8A4F22"/>
+    </linearGradient>
+  </defs>
+  <!-- haz del foco -->
+  <path d="M842 0 L896 0 L1010 196 L720 196Z" fill="url(#foco)"/>
+  <!-- tarima -->
+  <path d="M520 178 L1200 172 V240 H520Z" fill="url(#tabla)"/>
+  <path d="M520 178 L1200 172 V176 L520 182Z" fill="#8C5A30"/>
+  <g stroke="#24160F" stroke-width="1" opacity=".55">
+    <path d="M520 196 L1200 192 M520 214 L1200 212 M520 230 L1200 229"/>
+  </g>
+  <ellipse cx="866" cy="198" rx="150" ry="16" fill="url(#charco)"/>
+  <!-- taburete -->
+  <g fill="#141217">
+    <ellipse cx="830" cy="138" rx="24" ry="5"/>
+    <rect x="808" y="138" width="4" height="58" transform="rotate(8 810 138)"/>
+    <rect x="848" y="138" width="4" height="58" transform="rotate(-8 850 138)"/>
+    <rect x="827" y="140" width="4" height="56"/>
+    <rect x="812" y="172" width="38" height="3"/>
+  </g>
+  <!-- guitarra apoyada en el taburete -->
+  <g transform="rotate(-14 786 150)">
+    <rect x="782" y="56" width="8" height="66" rx="2" fill="#2A1A12"/>
+    <rect x="779" y="48" width="14" height="14" rx="3" fill="#2A1A12"/>
+    <path d="M786 112 c-20 0 -26 12 -22 24 c3 9 -6 12 -6 26 c0 18 14 28 28 28 s28 -10 28 -28 c0 -14 -9 -17 -6 -26 c4 -12 -2 -24 -22 -24z" fill="url(#caja)"/>
+    <circle cx="786" cy="148" r="7.5" fill="#1B120D"/>
+    <circle cx="786" cy="148" r="9.5" fill="none" stroke="#E3BB5F" stroke-width="1.2" stroke-dasharray="2 1.5"/>
+    <rect x="776" y="170" width="20" height="4" rx="1.5" fill="#2A1A12"/>
+  </g>
+  <!-- micro con su pie -->
+  <g fill="#141217">
+    <rect x="918" y="96" width="3" height="96"/>
+    <path d="M904 196 L935 196 L928 190 L911 190Z"/>
+    <rect x="919" y="94" width="34" height="3" transform="rotate(-24 919 95)"/>
+    <rect x="944" y="72" width="9" height="16" rx="4.5" transform="rotate(-24 948 80)"/>
+  </g>
+  <!-- café: mesitas con vela y público -->
+  <g fill="#0F1015">
+    <path d="M0 240 V196 C40 186 80 190 120 196 C160 186 210 186 250 198 C290 188 340 188 380 198 C420 190 470 192 520 200 V240Z"/>
+    <circle cx="46" cy="176" r="13"/><path d="M28 200 C30 184 62 184 64 200Z"/>
+    <circle cx="96" cy="181" r="12"/><path d="M79 202 C81 188 111 188 113 202Z"/>
+    <circle cx="214" cy="178" r="13"/><path d="M196 202 C198 186 230 186 232 202Z"/>
+    <circle cx="352" cy="180" r="12"/><path d="M335 203 C337 189 367 189 369 203Z"/>
+    <circle cx="410" cy="176" r="13"/><path d="M392 202 C394 186 426 186 428 202Z"/>
+    <rect x="128" y="196" width="60" height="4" rx="2"/><rect x="156" y="200" width="4" height="40"/>
+    <rect x="262" y="198" width="60" height="4" rx="2"/><rect x="290" y="202" width="4" height="38"/>
+    <rect x="440" y="200" width="56" height="4" rx="2"/><rect x="466" y="204" width="4" height="36"/>
+  </g>
+  <g>
+    <rect x="155" y="186" width="6" height="10" rx="1" fill="#E9DCC8"/><ellipse cx="158" cy="182" rx="2.4" ry="4" fill="#FFD27A"/>
+    <circle cx="158" cy="184" r="14" fill="#FFD27A" opacity=".12"/>
+    <rect x="289" y="188" width="6" height="10" rx="1" fill="#E9DCC8"/><ellipse cx="292" cy="184" rx="2.4" ry="4" fill="#FFD27A"/>
+    <circle cx="292" cy="186" r="14" fill="#FFD27A" opacity=".12"/>
+    <rect x="465" y="190" width="6" height="10" rx="1" fill="#E9DCC8"/><ellipse cx="468" cy="186" rx="2.4" ry="4" fill="#FFD27A"/>
+    <circle cx="468" cy="188" r="14" fill="#FFD27A" opacity=".12"/>
+  </g>
+  <!-- notas que suben del escenario -->
+  <g fill="#E3BB5F" opacity=".55">
+    <ellipse cx="985" cy="96" rx="5" ry="3.6" transform="rotate(-20 985 96)"/><rect x="989" y="70" width="1.6" height="26"/>
+    <ellipse cx="1030" cy="64" rx="4.5" ry="3.2" transform="rotate(-20 1030 64)"/><rect x="1034" y="40" width="1.6" height="24"/>
+    <path d="M1035.6 40 q8 4 6 12 q-1 -6 -6 -7z"/>
+  </g>
+  <rect x="0" y="232" width="1200" height="9" fill="#F5EFE4"/>
+</svg>
