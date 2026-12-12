@@ -41,11 +41,11 @@
   // Instrumentos que se ven en la web, en orden (familia: para agrupar y filtrar).
   // largo: duración de un golpe en segundos (las grabaciones propias se igualan a esto).
   const CATALOGO = [
-    { id: 'rasgueoAbajo',   nombre: 'Rasgueo ↓',        familia: 'guitarra',  largo: 0.45 },
-    { id: 'rasgueoArriba',  nombre: 'Rasgueo ↑',        familia: 'guitarra',  largo: 0.35 },
+    { id: 'rasgueoAbajo',   nombre: 'Rasgueo ↓',        familia: 'guitarra',  largo: 0.12 },
+    { id: 'rasgueoArriba',  nombre: 'Rasgueo ↑',        familia: 'guitarra',  largo: 0.08 },
     { id: 'rasgueoApagado', nombre: 'Rasgueo apagado',  familia: 'guitarra',  largo: 0.08 },
-    { id: 'bordon',         nombre: 'Bordón',           familia: 'guitarra',  largo: 0.5 },
-    { id: 'bordonAlto',     nombre: 'Bordón alterno',   familia: 'guitarra',  largo: 0.5 },
+    { id: 'bordon',         nombre: 'Bordón',           familia: 'guitarra',  largo: 0.1 },
+    { id: 'bordonAlto',     nombre: 'Bordón alterno',   familia: 'guitarra',  largo: 0.1 },
     { id: 'nudillo',        nombre: 'Golpe en la tapa', familia: 'guitarra',  largo: 0.1 },
     { id: 'bombo',          nombre: 'Bombo',            familia: 'bateria',   largo: 0.4 },
     { id: 'caja',           nombre: 'Caja',             familia: 'bateria',   largo: 0.2 },
@@ -367,56 +367,39 @@
     o.start(t); o.stop(t + 0.05);
   }
 
-  // ---------- Guitarra (cuerdas pulsadas, Karplus-Strong) ----------
-  // Se calculan una vez al iniciar: acorde de Mi menor al aire (no molesta con casi ninguna tonalidad
-  // cuando se usa como referencia rítmica), cuerdas medio apagadas para que suene a percusión.
-  const MI_MENOR = [82.41, 123.47, 164.81, 196.0, 246.94, 329.63];   // E2 B2 E3 G3 B3 E4
-  const guitarra = {};
-  function cuerda(d, inicio, f, sr, amort, brillo, amp) {
-    const N = Math.max(2, Math.round(sr / f));
-    const lazo = new Float32Array(N);
-    let prev = 0;
-    for (let i = 0; i < N; i++) { const r = Math.random() * 2 - 1; prev = prev + brillo * (r - prev); lazo[i] = prev; }
-    let k = 0;
-    for (let i = inicio; i < d.length; i++) {
-      const sig = (k + 1) % N;
-      const v = lazo[k];
-      lazo[k] = amort * 0.5 * (lazo[k] + lazo[sig]);
-      d[i] += v * amp;
-      k = sig;
+  // ---------- Guitarra, solo percusiva (12-dic, Lito: sin acorde, sin notas) ----------
+  // Las cuerdas van apagadas con la mano: se oye el roce de la púa/uñas cuerda a cuerda y el golpe
+  // en la madera, nunca una nota. Cada cuerda es un chasquido de ruido filtrado muy corto.
+  function rasgar(t, vel, h, dest, cuerdas, separacion, centro, cuerpo) {
+    const bp = filtro('bandpass', centro * (1 + azar(0.06 * h)), 0.9);
+    const hp = filtro('highpass', 350);
+    bp.connect(hp).connect(dest);
+    for (let i = 0; i < cuerdas; i++) {
+      const dt = i * separacion * (1 + azar(0.15 * h));
+      const n = fuenteRuido(t + dt, 0.03);
+      const g = envolvente(t + dt, vel * (0.55 + 0.45 * i / cuerdas) * 1.6, 0.0008, 0.012 + azar(0.003 * h));
+      n.connect(g).connect(bp);
+    }
+    if (cuerpo) {   // la mano golpea la tapa al caer: golpe sordo de madera, sin tono claro
+      const n = fuenteRuido(t, 0.08);
+      const lp = filtro('lowpass', 420, 0.7);
+      const g = envolvente(t, vel * cuerpo, 0.001, 0.05);
+      n.connect(lp).connect(g).connect(dest);
     }
   }
-  function renderGuitarra() {
-    const sr = ctx.sampleRate;
-    const hacer = (seg, fn) => {
-      const b = ctx.createBuffer(1, Math.floor(sr * seg), sr);
-      const d = b.getChannelData(0);
-      fn(d, sr);
-      // apagado de la mano: caída exponencial y fundido final
-      const tau = seg * 0.35;
-      let pico = 0;
-      for (let i = 0; i < d.length; i++) { d[i] *= Math.exp(-(i / sr) / tau); pico = Math.max(pico, Math.abs(d[i])); }
-      const f = Math.floor(sr * 0.02);
-      for (let i = 0; i < f; i++) d[d.length - 1 - i] *= i / f;
-      if (pico > 0) for (let i = 0; i < d.length; i++) d[i] *= 0.9 / pico;
-      return b;
-    };
-    guitarra.rasgueoAbajo = hacer(0.5, (d, sr) => MI_MENOR.forEach((f, i) =>
-      cuerda(d, Math.floor(sr * 0.011 * i), f, sr, 0.994, 0.55, i < 2 ? 0.8 : 1)));
-    guitarra.rasgueoArriba = hacer(0.38, (d, sr) => MI_MENOR.slice(2).reverse().forEach((f, i) =>
-      cuerda(d, Math.floor(sr * 0.009 * i), f, sr, 0.993, 0.75, 0.85)));
-    guitarra.bordon = hacer(0.6, (d, sr) => cuerda(d, 0, MI_MENOR[0], sr, 0.997, 0.45, 1));
-    guitarra.bordonAlto = hacer(0.55, (d, sr) => cuerda(d, 0, MI_MENOR[1], sr, 0.996, 0.5, 1));
-  }
-  function tocarGuitarra(nombre) {
+  function rasgueoAbajo(t, vel, h, dest) { rasgar(t, vel, h, dest, 6, 0.009, 1900, 2.2); }
+  function rasgueoArriba(t, vel, h, dest) { rasgar(t, vel * 1.5, h, dest, 4, 0.007, 2800, 0); }
+  // Bordón: el pulgar sobre la cuerda grave apagada; golpe grave y corto, sin nota
+  function bordonPercusivo(centro, cuerpo) {
     return function (t, vel, h, dest) {
-      if (!guitarra[nombre]) renderGuitarra();
-      const s = ctx.createBufferSource();
-      s.buffer = guitarra[nombre];
-      s.playbackRate.value = 1 + azar(0.004 * h);
-      const g = ctx.createGain(); g.gain.value = vel;
-      s.connect(g).connect(dest);
-      s.start(t);
+      const n = fuenteRuido(t, 0.1);
+      const lp = filtro('lowpass', centro * (1 + azar(0.08 * h)), 1.2);
+      const g = envolvente(t, vel * cuerpo, 0.0015, 0.055);
+      n.connect(lp).connect(g).connect(dest);
+      const c = fuenteRuido(t, 0.02);
+      const bp = filtro('bandpass', 1500, 1);
+      const gc = envolvente(t, vel * 0.5, 0.0005, 0.008);
+      c.connect(bp).connect(gc).connect(dest);
     };
   }
   // Rasgueo apagado («chas»): la mano cae sobre las cuerdas y las apaga.
@@ -436,8 +419,7 @@
 
   const SINTES = { nudillo, cajonBajo, cajonAgudo, palmaSorda, palmaClara, jaleo,
     bombo, caja, aro, escobilla, charles, shaker, pandero, chasquido, rasgueoApagado,
-    rasgueoAbajo: tocarGuitarra('rasgueoAbajo'), rasgueoArriba: tocarGuitarra('rasgueoArriba'),
-    bordon: tocarGuitarra('bordon'), bordonAlto: tocarGuitarra('bordonAlto') };
+    rasgueoAbajo, rasgueoArriba, bordon: bordonPercusivo(320, 14), bordonAlto: bordonPercusivo(620, 8) };
 
   // Sonidos de serie grabados (js/sonidos-reales.js: μ-law en base64, grabaciones CC0).
   // Suenan cuando no hay grabaciones propias; si no está el archivo, suena la síntesis.
@@ -520,7 +502,6 @@
       });
       NOMBRES.forEach(convertirCrudas);
       cargarDeSerie();
-      renderGuitarra();
       buscarVoz();
       if ('speechSynthesis' in global) {
         global.speechSynthesis.onvoiceschanged = buscarVoz;
