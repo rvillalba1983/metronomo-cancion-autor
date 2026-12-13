@@ -217,6 +217,7 @@ I18N.add({
 "Escobillas en corcheas con acentos, bombo en el {0} y el {1} y bajos alternos.": "Goga a cikin takwas tare da accent, shura a kan {0} da {1} da madadin bass.",
 "Escuchar": "Saurara",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "Sarari: farawa/tsayawa · Kibau: ± {0} bugun/ min · T: matsa · Anyi da Audio na Yanar Gizo, babu talla.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "Sarari: farawa/tsayawa · Kibau: ± {0} bugun/ min · T: matsa",
 "Este marcaje es de estudio y no lleva jaleos": "Wannan tsarin aiki ne kuma ba shi da jaleos",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Wannan tsarin yana da jaleos kuma suna kan: za su shigo nan da nan. Tap don daidaita su",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "Wannan tsari yana da jaleos, amma an kashe su. Tap don kunna su",

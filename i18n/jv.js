@@ -217,6 +217,7 @@ I18N.add({
 "Escobillas en corcheas con acentos, bombo en el {0} y el {1} y bajos alternos.": "Sikat ing wolung kanthi aksen, nyepak {0} lan {1} lan bass gantian.",
 "Escuchar": "Rungokno",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "Spasi: wiwitan/mandheg · Panah: ± {0} ketukan/ min · T: tutul · Digawe nganggo Audio Web, ora ana iklan.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "Spasi: wiwitan/mandheg · Panah: ± {0} ketukan/ min · T: tutul",
 "Este marcaje es de estudio y no lleva jaleos": "Iki pola laku lan ora duwe jaleos",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Pola iki wis jaleos lan lagi ing: padha bakal teka ing saiki banjur. Tap kanggo nyetel",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "Pola iki duwe jaleos, nanging padha mati. Tap kanggo nguripake",

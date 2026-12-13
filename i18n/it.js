@@ -217,6 +217,7 @@ I18N.add({
 "Escobillas en corcheas con acentos, bombo en el {0} y el {1} y bajos alternos.": "Pennelli in ottavi con accenti, calcio su {0} e {1} e bassi alternati.",
 "Escuchar": "Ascoltare",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "Spazio: avvio/arresto · Frecce: ± {0} battiti/ min · T: tocca · Realizzato con Web Audio, senza pubblicità.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "Spazio: avvio/arresto · Frecce: ± {0} battiti/ min · T: tocca",
 "Este marcaje es de estudio y no lleva jaleos": "Questo è un modello di pratica e non ha jaleos",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Questo modello ha i jaleos e sono accesi: entreranno di tanto in tanto. Tap per regolarli",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "Questo modello ha jaleos, ma sono disattivati. Tap per attivarli",

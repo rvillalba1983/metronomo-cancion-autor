@@ -217,6 +217,7 @@ I18N.add({
 "Escobillas en corcheas con acentos, bombo en el {0} y el {1} y bajos alternos.": "アクセントを加えて 8 分音符でブラシし、 {0}と{1}をキックし、ベースを交互に演奏します。",
 "Escuchar": "聞く",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "スペース: 開始/停止 · 矢印: ± {0}拍/ min · T: タップ · Web オーディオで作成され、広告はありません。",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "スペース: 開始/停止 · 矢印: ± {0}拍/ min · T: タップ",
 "Este marcaje es de estudio y no lleva jaleos": "これは練習パターンであり、ハレオはありません",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "このパターンにはハレオがいて、オンになっています。時々入ってきます。 Tapて調整します",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "このパターンにはハレオがありますが、外れています。 Tapてオンにします",

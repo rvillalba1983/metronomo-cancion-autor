@@ -217,6 +217,7 @@ I18N.add({
 "Escobillas en corcheas con acentos, bombo en el {0} y el {1} y bajos alternos.": "উচ্চারণ সহ অষ্টম স্থানে ব্রাশ, {0} এবং {1} এবং পর্যায়ক্রমে বাসে কিক করুন।",
 "Escuchar": "শুনুন",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "স্থান: স্টার্ট/স্টপ · তীর: ± {0} বিট/ min · টি: ট্যাপ · ওয়েব অডিও দিয়ে তৈরি, কোনো বিজ্ঞাপন নেই৷",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "স্থান: স্টার্ট/স্টপ · তীর: ± {0} বিট/ min · টি: ট্যাপ",
 "Este marcaje es de estudio y no lleva jaleos": "এটি একটি অনুশীলন প্যাটার্ন এবং কোন জালিওস নেই",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "এই প্যাটার্নে jaleos আছে এবং সেগুলি চালু আছে: তারা এখন এবং তারপরে আসবে। এগুলি সামঞ্জস্য করতে Tap",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "এই প্যাটার্ন jaleos আছে, কিন্তু তারা বন্ধ. সেগুলি চালু করতে Tap ৷",

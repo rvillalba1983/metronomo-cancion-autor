@@ -217,6 +217,7 @@ I18N.add({
 "Escobillas en corcheas con acentos, bombo en el {0} y el {1} y bajos alternos.": "用重音刷八分之一，踢{0}和{1}以及交替低音。",
 "Escuchar": "聽",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "空白鍵：開始/停止 · 箭頭：± {0}節拍/ min · T：點按 · 使用網路音訊製作，無廣告。",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "空白鍵：開始/停止 · 箭頭：± {0}節拍/ min · T：點按",
 "Este marcaje es de estudio y no lleva jaleos": "這是一種練習模式，沒有 jaleos",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "這種模式有 jaleos 並且它們正在運行：它們會時不時地出現。 Tap即可調整它們",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "這種模式有 jaleos，但它們已關閉。 Tap將其打開",

@@ -217,6 +217,7 @@ I18N.add({
 "Escobillas en corcheas con acentos, bombo en el {0} y el {1} y bajos alternos.": "Brashi katika sehemu ya nane yenye lafudhi, piga {0} na {1} na besi zinazopishana.",
 "Escuchar": "Sikiliza",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "Nafasi: anza/simamisha · Mishale: ± {0} mpigo/ min · T: gonga · Imetengenezwa kwa Sauti ya Wavuti, hakuna matangazo.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "Nafasi: anza/simamisha · Mishale: ± {0} mpigo/ min · T: gonga",
 "Este marcaje es de estudio y no lleva jaleos": "Huu ni muundo wa mazoezi na hauna jaleos",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Mchoro huu una jaleos na zimewashwa: zitaingia mara kwa mara. Tap ili kuzirekebisha",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "Mchoro huu una jaleos, lakini wamezimwa. Tap ili kuziwasha",

@@ -217,6 +217,7 @@ I18N.add({
 "Escobillas en corcheas con acentos, bombo en el {0} y el {1} y bajos alternos.": "స్వరాలు, {0} మరియు {1} పై కిక్ మరియు ఆల్టర్నేటింగ్ బాస్‌తో ఎనిమిదవ స్థానంలో ఉన్న బ్రష్‌లు.",
 "Escuchar": "వినండి",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "స్పేస్: ప్రారంభం/ఆపు · బాణాలు: ± {0} బీట్/ min · T: ట్యాప్ · వెబ్ ఆడియోతో రూపొందించబడింది, ప్రకటనలు లేవు.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "స్పేస్: ప్రారంభం/ఆపు · బాణాలు: ± {0} బీట్/ min · T: ట్యాప్",
 "Este marcaje es de estudio y no lleva jaleos": "ఇది ప్రాక్టీస్ ప్యాటర్న్ మరియు జాలీయోలు లేవు",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "ఈ నమూనాలో జాలియోలు ఉన్నాయి మరియు అవి ఆన్‌లో ఉన్నాయి: అవి అప్పుడప్పుడు వస్తాయి. వాటిని సర్దుబాటు చేయడానికి Tap",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "ఈ నమూనాలో జాలియోలు ఉన్నాయి, కానీ అవి ఆఫ్‌లో ఉన్నాయి. వాటిని ఆన్ చేయడానికి Tap",

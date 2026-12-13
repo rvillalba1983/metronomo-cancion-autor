@@ -217,6 +217,7 @@ I18N.add({
 "Escobillas en corcheas con acentos, bombo en el {0} y el {1} y bajos alternos.": "Brushes dina kadalapan kalayan aksen, nyepak dina {0} jeung {1} jeung bass bolak-balik.",
 "Escuchar": "Dengekeun",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "Spasi: ngamimitian/eureun · Panah: ± {0} ketukan/ min · T: ketok · Dijieun ku Audio Web, teu aya iklan.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "Spasi: ngamimitian/eureun · Panah: ± {0} ketukan/ min · T: ketok",
 "Este marcaje es de estudio y no lleva jaleos": "Ieu pola prakték sarta euweuh jaleos",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Pola ieu ngagaduhan jaleos sareng aranjeunna hurung: aranjeunna bakal asup ayeuna teras. Tap pikeun nyaluyukeunana",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "Pola ieu boga jaleos, tapi aranjeunna pareum. Tap pikeun ngahurungkeunana",

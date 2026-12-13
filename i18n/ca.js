@@ -217,6 +217,7 @@ I18N.add({
 "Escobillas en corcheas con acentos, bombo en el {0} y el {1} y bajos alternos.": "Raspalls en vuitens amb accents, puntades a {0} i {1} i baix alternatiu.",
 "Escuchar": "Escolta",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "Espai: inici/atura · Fletxes: ± {0} ritme/ min · T: toc · Fet amb Web Audio, sense anuncis.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "Espai: inici/atura · Fletxes: ± {0} ritme/ min · T: toc",
 "Este marcaje es de estudio y no lleva jaleos": "Aquest és un patró de pràctica i no té jaleos",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Aquest patró té jaleos i estan activats: entraran de tant en tant. Tap per ajustar-los",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "Aquest patró té jaleos, però estan apagats. Tap per activar-los",

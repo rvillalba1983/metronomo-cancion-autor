@@ -217,6 +217,7 @@ I18N.add({
 "Escobillas en corcheas con acentos, bombo en el {0} y el {1} y bajos alternos.": "ഉച്ചാരണങ്ങളോടെ എട്ടാം സ്ഥാനത്തുള്ള ബ്രഷുകൾ, {0}, {1} എന്നിവയിൽ കിക്ക് ചെയ്യുക, ബാസ് മാറിമാറി.",
 "Escuchar": "കേൾക്കുക",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "ഇടം: ആരംഭിക്കുക/നിർത്തുക · അമ്പടയാളങ്ങൾ: ± {0} ബീറ്റ്/ min · T: ടാപ്പ് · വെബ് ഓഡിയോ ഉപയോഗിച്ച് നിർമ്മിച്ചത്, പരസ്യങ്ങളില്ല.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "ഇടം: ആരംഭിക്കുക/നിർത്തുക · അമ്പടയാളങ്ങൾ: ± {0} ബീറ്റ്/ min · T: ടാപ്പ്",
 "Este marcaje es de estudio y no lleva jaleos": "ഇതൊരു പ്രാക്ടീസ് പാറ്റേണാണ്, കൂടാതെ ജാലിയോകളൊന്നുമില്ല",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "ഈ പാറ്റേണിൽ ജാലിയോകൾ ഉണ്ട്, അവ ഓണാണ്: അവ ഇടയ്ക്കിടെ വരും. അവ ക്രമീകരിക്കാൻ Tap",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "ഈ പാറ്റേണിൽ ജാലിയോസ് ഉണ്ട്, പക്ഷേ അവ ഓഫാണ്. അവ ഓണാക്കാൻ Tap",

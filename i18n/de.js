@@ -217,6 +217,7 @@ I18N.add({
 "Escobillas en corcheas con acentos, bombo en el {0} y el {1} y bajos alternos.": "Pinsel in Achteln mit Akzenten, Kick auf {0} und {1} und abwechselndem Bass.",
 "Escuchar": "Hören",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "Leertaste: Start/Stopp · Pfeile: ± {0} Schlag/ min · T: Tippen · Hergestellt mit Web Audio, keine Werbung.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "Leertaste: Start/Stopp · Pfeile: ± {0} Schlag/ min · T: Tippen",
 "Este marcaje es de estudio y no lleva jaleos": "Dies ist ein Übungsmuster und hat keine Jaleos",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Dieses Muster hat Jaleos und sie sind an: Sie werden ab und zu reinkommen. Tap, um sie anzupassen",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "Dieses Muster hat Jaleos, aber sie sind aus. Tap, um sie einzuschalten",

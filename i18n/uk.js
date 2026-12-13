@@ -217,6 +217,7 @@ I18N.add({
 "Escobillas en corcheas con acentos, bombo en el {0} y el {1} y bajos alternos.": "Кисті у восьмих з акцентами, удари на {0} і {1} та чергування баса.",
 "Escuchar": "Слухай",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "Пробіл: старт/зупинка · Стрілки: ± {0} ударів/ min · T: торкніться · Створено з веб-аудіо, без реклами.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "Пробіл: старт/зупинка · Стрілки: ± {0} ударів/ min · T: торкніться",
 "Este marcaje es de estudio y no lleva jaleos": "Це практичний зразок і не має жалео",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "У цьому шаблоні є жалео, і вони активні: час від часу вони з’являться. Tap, щоб налаштувати їх",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "У цьому шаблоні є жалео, але вони вимкнені. Tap, щоб увімкнути їх",

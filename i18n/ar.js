@@ -217,6 +217,7 @@ I18N.add({
 "Escobillas en corcheas con acentos, bombo en el {0} y el {1} y bajos alternos.": "فرش على شكل ثمانية مع لهجات، اركل على {0} و {1} وتناوب الجهير.",
 "Escuchar": "يستمع",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "المسافة: بدء/إيقاف · الأسهم: ± {0} نبضة/ min · T: اضغط · تم إنشاؤها باستخدام صوت الويب، بدون إعلانات.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "المسافة: بدء/إيقاف · الأسهم: ± {0} نبضة/ min · T: اضغط",
 "Este marcaje es de estudio y no lleva jaleos": "هذا نمط تدريبي ولا يحتوي على جاليوس",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "يحتوي هذا النمط على jaleos وهم قيد التشغيل: سوف يأتون بين الحين والآخر. Tap لضبطها",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "يحتوي هذا النمط على جاليوس، لكنه معطل. Tap لتشغيلها",

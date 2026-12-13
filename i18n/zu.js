@@ -217,6 +217,7 @@ I18N.add({
 "Escobillas en corcheas con acentos, bombo en el {0} y el {1} y bajos alternos.": "Amabhulashi ngo-eighth anama-accents, khahlela kokuthi {0} kanye {1} kanye namabhesi ashintshanayo.",
 "Escuchar": "Lalela",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "Isikhala: qala/ima · Imicibisholo: ± {0} bhithi/ min · T: thepha · Kwenziwe ngomsindo wewebhu, azikho izikhangiso.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "Isikhala: qala/ima · Imicibisholo: ± {0} bhithi/ min · T: thepha",
 "Este marcaje es de estudio y no lleva jaleos": "Lena iphethini yokuzilolonga futhi ayinawo ama-jaleos",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Le phethini inama-jaleos futhi avuliwe: azongena njalo. Tap ukuze uzilungise",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "Le phethini ine-jaleos, kodwa ivaliwe. Tap ukuze uzivule",

@@ -217,6 +217,7 @@ I18N.add({
 "Escobillas en corcheas con acentos, bombo en el {0} y el {1} y bajos alternos.": "Siveltimet kahdeksasosissa aksenteilla, potku {0} ja {1} sekä vuorotteleva basso.",
 "Escuchar": "Kuunnella",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "Välilyönti: aloitus/lopetus · Nuolet: ± {0} lyönti/ min · T: napautus · Made with Web Audio, ei mainoksia.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "Välilyönti: aloitus/lopetus · Nuolet: ± {0} lyönti/ min · T: napautus",
 "Este marcaje es de estudio y no lleva jaleos": "Tämä on harjoitusmalli, eikä siinä ole jaleoja",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Tässä mallissa on jaleot ja ne ovat päällä: niitä tulee silloin tällöin. Tap niitä napauttamalla",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "Tässä mallissa on jaleot, mutta ne ovat pois päältä. Tap ne käyttöön napauttamalla",

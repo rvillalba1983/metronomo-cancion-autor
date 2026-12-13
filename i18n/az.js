@@ -217,6 +217,7 @@ I18N.add({
 "Escobillas en corcheas con acentos, bombo en el {0} y el {1} y bajos alternos.": "Vurğu, {0} və {1} və alternativ bas ilə səkkizdə fırçalar.",
 "Escuchar": "Qulaq as",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "Boşluq: start/stop · Oklar: ± {0} döyüntü/ min · T: vurun · Veb Audio ilə hazırlanmışdır, reklam yoxdur.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "Boşluq: start/stop · Oklar: ± {0} döyüntü/ min · T: vurun",
 "Este marcaje es de estudio y no lleva jaleos": "Bu təcrübə nümunəsidir və heç bir jaleo yoxdur",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Bu modelin jaleoları var və onlar açıqdır: onlar indi və sonra daxil olacaqlar. Onları tənzimləmək üçün Tap",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "Bu naxışın jaleoları var, lakin onlar sönükdür. Onları yandırmaq üçün Tap",

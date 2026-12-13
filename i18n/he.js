@@ -217,6 +217,7 @@ I18N.add({
 "Escobillas en corcheas con acentos, bombo en el {0} y el {1} y bajos alternos.": "מברישים בשמיניות עם מבטאים, בועט על {0} ו- {1} ובס לסירוגין.",
 "Escuchar": "לְהַקְשִׁיב",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "רווח: התחלה/עצירה · חצים: ± {0} פעימה/ min · T: הקשה · נוצר עם אודיו אינטרנט, ללא פרסומות.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "רווח: התחלה/עצירה · חצים: ± {0} פעימה/ min · T: הקשה",
 "Este marcaje es de estudio y no lleva jaleos": "זהו דפוס תרגול ואין לו ג'ליאו",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "לדפוס הזה יש ג'ליאו והם פועלים: הם ייכנסו מדי פעם. Tap כדי להתאים אותם",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "לתבנית הזו יש ג'ליאו, אבל הם כבויים. Tap כדי להפעיל אותם",

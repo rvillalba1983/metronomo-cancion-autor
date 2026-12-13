@@ -217,6 +217,7 @@ I18N.add({
 "Escobillas en corcheas con acentos, bombo en el {0} y el {1} y bajos alternos.": "Brushes in achtsten met accenten, kick op {0} en {1} en afwisselende bas.",
 "Escuchar": "Luisteren",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "Spatie: start/stop · Pijlen: ± {0} tel/ min · T: tikken · Gemaakt met webaudio, geen advertenties.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "Spatie: start/stop · Pijlen: ± {0} tel/ min · T: tikken",
 "Este marcaje es de estudio y no lleva jaleos": "Dit is een oefenpatroon en bevat geen jaleos",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Dit patroon heeft jaleos en ze zijn aan: ze komen zo nu en dan binnen. Tap om ze aan te passen",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "Dit patroon bevat jaleos, maar deze zijn uitgeschakeld. Tap om ze in te schakelen",

@@ -217,6 +217,7 @@ I18N.add({
 "Escobillas en corcheas con acentos, bombo en el {0} y el {1} y bajos alternos.": "အဋ္ဌမမြောက်တွင် လေယူလေသိမ်းဖြင့် စုတ်တံ၊ {0} နှင့် {1} နှင့် အလှည့်အပြောင်း ဘေ့စ်။",
 "Escuchar": "နားထောင်ပါ။",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "နေရာလွတ်- start/stop · မြှားများ- ± {0} beat/ min · T: ကိုနှိပ်ပါ · ဝဘ်အသံဖြင့် ပြုလုပ်ထားပြီး ကြော်ငြာများမရှိပါ။",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "နေရာလွတ်- start/stop · မြှားများ- ± {0} beat/ min · T: ကိုနှိပ်ပါ",
 "Este marcaje es de estudio y no lleva jaleos": "ဤသည်မှာ လေ့ကျင့်မှုပုံစံဖြစ်ပြီး jaleos မရှိပါ။",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "ဤပုံစံတွင် jaleos ပါရှိပြီး ၎င်းတို့သည် ဖွင့်ထားသည်- ၎င်းတို့သည် ယခုအချိန်၌ ဝင်ရောက်လာမည်ဖြစ်သည်။ ၎င်းတို့ကို Tap ညှိရန် တို့ပါ။",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "ဤပုံစံတွင် jaleos ပါသော်လည်း ၎င်းတို့သည် ပျက်သွားပါသည်။ ၎င်းတို့ကိုဖွင့်ရန် Tap ။",
