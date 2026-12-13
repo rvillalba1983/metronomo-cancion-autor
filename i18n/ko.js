@@ -217,6 +217,7 @@ I18N.add({
 "Escobillas en corcheas con acentos, bombo en el {0} y el {1} y bajos alternos.": "악센트가 있는 8도 브러시, {0} 및 {1} 및 베이스 교대.",
 "Escuchar": "듣다",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "스페이스: 시작/중지 · 화살표: ± {0} 비트/ min · T: 탭 · 웹 오디오로 제작, 광고 없음.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "스페이스: 시작/중지 · 화살표: ± {0} 비트/ min · T: 탭",
 "Este marcaje es de estudio y no lleva jaleos": "이것은 연습 패턴이며 잘레오가 없습니다.",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "이 패턴에는 jaleos가 있고 켜져 있습니다. 그들은 때때로 들어올 것입니다. Tap 조정하세요.",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "이 패턴에는 jaleos가 있지만 꺼져 있습니다. Tap 하여 켜세요.",

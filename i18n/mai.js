@@ -217,6 +217,7 @@ I18N.add({
 "Escobillas en corcheas con acentos, bombo en el {0} y el {1} y bajos alternos.": "उच्चारण के साथ आठवाँ में ब्रश, {0} और {1} पर किक और बारी-बारी से बास |",
 "Escuchar": "सुनू",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "स्पेस: शुरू/बंद · तीर: ± {0} बीट/ min · टी: टैप · वेब ऑडियो स बनल, कोनो विज्ञापन नहि।",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "स्पेस: शुरू/बंद · तीर: ± {0} बीट/ min · टी: टैप",
 "Este marcaje es de estudio y no lleva jaleos": "ई अभ्यासक पैटर्न अछि आ एहि मे कोनो जलेओ नहि अछि",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "एहि पैटर्न मे जलेओ अछि आ ओ सभ चालू अछि: बीच-बीच मे आबि जायत। हुनका समायोजित करबाक लेल Tap",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "एहि पैटर्न मे जलेओ अछि, मुदा ओ बंद अछि। हुनका सभकेँ चालू करबाक लेल Tap",

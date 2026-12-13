@@ -217,6 +217,7 @@ I18N.add({
 "Escobillas en corcheas con acentos, bombo en el {0} y el {1} y bajos alternos.": "Mga brush sa ikawalo na may mga accent, sipa sa {0} at {1} at alternating bass.",
 "Escuchar": "Makinig ka",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "Space: start/stop · Mga arrow: ± {0} beat/ min · T: tap · Ginawa gamit ang Web Audio, walang ad.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "Space: start/stop · Mga arrow: ± {0} beat/ min · T: tap",
 "Este marcaje es de estudio y no lleva jaleos": "Ito ay isang pattern ng pagsasanay at walang mga jaleos",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "May mga jaleo ang pattern na ito at naka-on ang mga ito: papasok sila paminsan-minsan. Tap para isaayos ang mga ito",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "Ang pattern na ito ay may mga jaleos, ngunit wala ang mga ito. Tap para i-on ang mga ito",

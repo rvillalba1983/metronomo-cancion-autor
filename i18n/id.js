@@ -217,6 +217,7 @@ I18N.add({
 "Escobillas en corcheas con acentos, bombo en el {0} y el {1} y bajos alternos.": "Sapukan seperdelapan dengan aksen, tendang {0} dan {1} dan bass bergantian.",
 "Escuchar": "Mendengarkan",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "Spasi: mulai/berhenti · Panah: ± {0} detak/ min · T: ketuk · Dibuat dengan Audio Web, tanpa iklan.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "Spasi: mulai/berhenti · Panah: ± {0} detak/ min · T: ketuk",
 "Este marcaje es de estudio y no lleva jaleos": "Ini adalah pola latihan dan tidak ada jaleo",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Pola ini memiliki jaleo dan masih aktif: mereka akan masuk sesekali. Tap untuk menyesuaikannya",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "Pola ini memiliki jaleo, tetapi tidak aktif. Tap untuk menyalakannya",

@@ -217,6 +217,7 @@ I18N.add({
 "Escobillas en corcheas con acentos, bombo en el {0} y el {1} y bajos alternos.": "በስምንተኛ ደረጃ በድምፅ ብራሾች፣ {0} እና {1} ላይ ይምቱ እና ተለዋጭ ባስ።",
 "Escuchar": "ያዳምጡ",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "ቦታ፡ መጀመር/ማቆሚያ · ቀስቶች፡ ± {0} ምታ/ min · ቲ፡ መታ ያድርጉ · በድር ኦዲዮ የተሰራ፣ ምንም ማስታወቂያ የለም።",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "ቦታ፡ መጀመር/ማቆሚያ · ቀስቶች፡ ± {0} ምታ/ min · ቲ፡ መታ ያድርጉ",
 "Este marcaje es de estudio y no lleva jaleos": "ይህ የልምምድ ንድፍ ነው እና ጃሌኦስ የለውም",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "ይህ ስርዓተ-ጥለት jaleos አለው እና በርቷል፡ አሁን እና ከዛም ይመጣሉ። እነሱን ለማስተካከል Tap",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "ይህ ስርዓተ-ጥለት jaleos አለው፣ ግን ጠፍተዋል። እነሱን ለማብራት Tap",

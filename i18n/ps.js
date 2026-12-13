@@ -217,6 +217,7 @@ I18N.add({
 "Escobillas en corcheas con acentos, bombo en el {0} y el {1} y bajos alternos.": "د تلفظونو سره په اتمو برخو کې برشونه، په {0} او {1} کې کیک او بدیل باس.",
 "Escuchar": "واورئ",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "ځای: پیل / ودرول · تیر: ± {0} بیټ/ min · T: tap · د ویب آډیو سره جوړ شوی، هیڅ اعلانونه.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "ځای: پیل / ودرول · تیر: ± {0} بیټ/ min · T: tap",
 "Este marcaje es de estudio y no lleva jaleos": "دا د تمرین بیلګه ده او هیڅ جیلیوس نلري",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "دا نمونه جلیوس لري او دوی روان دي: دوی به اوس او بیا راشي. د دوی د تنظیم کولو لپاره Tap",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "دا نمونه جیلیوس لري، مګر دوی بند دي. د دوی د فعالولو لپاره Tap",

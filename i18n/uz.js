@@ -217,6 +217,7 @@ I18N.add({
 "Escobillas en corcheas con acentos, bombo en el {0} y el {1} y bajos alternos.": "Urg'u bilan sakkizdan birida cho'tkalar, {0} va {1} tepish va o'zgaruvchan bas.",
 "Escuchar": "Eshiting",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "Boʻsh joy: boshlash/toʻxtatish · Oʻqlar: ± {0} urish/ min · T: teging · Web Audio yordamida yaratilgan, reklamasiz.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "Boʻsh joy: boshlash/toʻxtatish · Oʻqlar: ± {0} urish/ min · T: teging",
 "Este marcaje es de estudio y no lleva jaleos": "Bu amaliyot namunasidir va hech qanday jaleosga ega emas",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Bu naqshda jaleos bor va ular yoniq: ular vaqti-vaqti bilan kirib kelishadi. Ularni sozlash uchun Tap",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "Ushbu naqshda jaleos bor, lekin ular o'chirilgan. Ularni yoqish uchun Tap",

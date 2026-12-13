@@ -217,6 +217,7 @@ I18N.add({
 "Escobillas en corcheas con acentos, bombo en el {0} y el {1} y bajos alternos.": "اٺين ۾ برش، تلفظ سان، {0} ۽ {1} تي لات ۽ متبادل باس.",
 "Escuchar": "ٻڌو",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "اسپيس: شروع/اسٽاپ · تير: ± {0} بيٽ/ min · ٽي: ٽيپ ڪريو ويب آڊيو سان ٺهيل، ڪوبه اشتهار نه.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "اسپيس: شروع/اسٽاپ · تير: ± {0} بيٽ/ min · ٽي: ٽيپ ڪريو",
 "Este marcaje es de estudio y no lleva jaleos": "هي هڪ مشق جو نمونو آهي ۽ ڪو به جليوس ناهي",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "هن نموني ۾ جليوس آهن ۽ اهي آهن: اهي هاڻي ۽ پوء اندر ايندا. ان کي ترتيب ڏيڻ لاء Tap",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "ھن نموني ۾ جليوس آھن، پر اھي بند آھن. ان کي چالو ڪرڻ لاء Tap",

@@ -217,6 +217,7 @@ I18N.add({
 "Escobillas en corcheas con acentos, bombo en el {0} y el {1} y bajos alternos.": "Børster i ottendedele med accenter, kick on {0} og {1} og vekslende bas.",
 "Escuchar": "Lytte",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "Mellemrum: start/stop · Pile: ± {0} slag/ min · T: tryk · Lavet med weblyd, ingen annoncer.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "Mellemrum: start/stop · Pile: ± {0} slag/ min · T: tryk",
 "Este marcaje es de estudio y no lleva jaleos": "Dette er et øvelsesmønster og har ingen jaleos",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Dette mønster har jaleoer, og de er tændt: de kommer ind nu og da. Tap for at justere dem",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "Dette mønster har jaleos, men de er slukket. Tap for at tænde dem",

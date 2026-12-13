@@ -217,6 +217,7 @@ I18N.add({
 "Escobillas en corcheas con acentos, bombo en el {0} y el {1} y bajos alternos.": "Πινέλα στα όγδοα με τόνους, χτυπήματα στα {0} και {1} και εναλλασσόμενα μπάσα.",
 "Escuchar": "Ακούω",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "Διάστημα: έναρξη/διακοπή · Βέλη: ± {0} ρυθμός/ min · T: πάτημα · Δημιουργήθηκε με ήχο ιστού, χωρίς διαφημίσεις.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "Διάστημα: έναρξη/διακοπή · Βέλη: ± {0} ρυθμός/ min · T: πάτημα",
 "Este marcaje es de estudio y no lleva jaleos": "Αυτό είναι ένα μοτίβο πρακτικής και δεν έχει jaleos",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "Αυτό το μοτίβο έχει jaleos και είναι ανοιχτά: θα μπαίνουν που και που. Tap για να τα προσαρμόσετε",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "Αυτό το μοτίβο έχει jaleos, αλλά είναι απενεργοποιημένα. Tap για να τα ενεργοποιήσετε",

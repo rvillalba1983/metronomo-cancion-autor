@@ -217,6 +217,7 @@ I18N.add({
 "Escobillas en corcheas con acentos, bombo en el {0} y el {1} y bajos alternos.": "உச்சரிப்புகளுடன் எட்டாவது தூரிகைகள், {0} மற்றும் {1} மற்றும் மாறி மாறி பாஸ்.",
 "Escuchar": "கேள்",
 "Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap · Hecho con Web Audio, sin anuncios.": "இடம்: தொடக்கம்/நிறுத்தம் · அம்புக்குறிகள்: ± {0} பீட்/ min · T: தட்டவும் · வலை ஆடியோ மூலம் உருவாக்கப்பட்டது, விளம்பரங்கள் இல்லை.",
+"Espacio: empezar/parar · Flechas: ±{0} golpe/min · T: tap": "இடம்: தொடக்கம்/நிறுத்தம் · அம்புக்குறிகள்: ± {0} பீட்/ min · T: தட்டவும்",
 "Este marcaje es de estudio y no lleva jaleos": "இது ஒரு பயிற்சி முறை மற்றும் ஜலியோக்கள் இல்லை",
 "Este marcaje lleva jaleos y están encendidos: saldrán de vez en cuando. Toca para ajustarlos": "இந்த பேட்டர்னில் ஜாலியோக்கள் உள்ளன, அவை இயக்கத்தில் உள்ளன: அவை அவ்வப்போது வரும். அவற்றைச் சரிசெய்ய Tap",
 "Este marcaje lleva jaleos, pero están quitados. Toca para encenderlos": "இந்த பேட்டர்னில் ஜாலியோக்கள் உள்ளன, ஆனால் அவை முடக்கப்பட்டுள்ளன. அவற்றை இயக்க Tap",
