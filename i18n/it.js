@@ -344,6 +344,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Tamburello, batte le mani e calcia su {0}.",
 "Para": "Per",
 "Para cantautoras y cantautores de todos los tiempos ·": "Per cantautori di tutti i tempi ·",
+"Para cantautoras y cantautores de todos los tiempos": "Per cantautori di tutti i tempi",
 "Para estudiar": "Per esercitarsi",
 "Para estudiar con calma": "Per una pratica tranquilla",
 "Para estudiar con calma: {0} golpes/min": "Per esercitarsi con calma: {0} battiti/ min",

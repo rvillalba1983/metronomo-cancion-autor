@@ -344,6 +344,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Igubhu, ukushaya izandla nokukhahlela ku- {0}.",
 "Para": "Ngoba",
 "Para cantautoras y cantautores de todos los tiempos ·": "Okwababhali bezingoma zabaculi bezikhathi zonke ·",
+"Para cantautoras y cantautores de todos los tiempos": "Okwababhali bezingoma zabaculi bezikhathi zonke",
 "Para estudiar": "Okokuzilolonga",
 "Para estudiar con calma": "Ukuze uzijwayeze ezolile",
 "Para estudiar con calma: {0} golpes/min": "Ukuzijwayeza okuzolile: {0} amabhithi/ min",

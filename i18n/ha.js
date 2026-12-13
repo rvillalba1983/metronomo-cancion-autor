@@ -344,6 +344,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Tambourine, tafa da shura akan {0}.",
 "Para": "Domin",
 "Para cantautoras y cantautores de todos los tiempos ·": "Ga mawaƙa-mawaƙa na kowane lokaci ·",
+"Para cantautoras y cantautores de todos los tiempos": "Ga mawaƙa-mawaƙa na kowane lokaci",
 "Para estudiar": "Domin yin aiki",
 "Para estudiar con calma": "Domin kwantar da hankali",
 "Para estudiar con calma: {0} golpes/min": "Don kwantar da hankali: {0} bugun / min",

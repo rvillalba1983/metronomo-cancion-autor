@@ -344,6 +344,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Rebana, keprok jeung najong kana {0}.",
 "Para": "Pikeun",
 "Para cantautoras y cantautores de todos los tiempos ·": "Pikeun panyanyi-penulis lagu sepanjang waktos ·",
+"Para cantautoras y cantautores de todos los tiempos": "Pikeun panyanyi-penulis lagu sepanjang waktos",
 "Para estudiar": "Pikeun latihan",
 "Para estudiar con calma": "Pikeun latihan tenang",
 "Para estudiar con calma: {0} golpes/min": "Pikeun latihan tenang: {0} ketukan/ min",

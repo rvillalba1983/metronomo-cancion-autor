@@ -344,6 +344,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Tambura, taps és rúgás: {0}.",
 "Para": "Mert",
 "Para cantautoras y cantautores de todos los tiempos ·": "Minden idők énekes-dalszerzőinek ·",
+"Para cantautoras y cantautores de todos los tiempos": "Minden idők énekes-dalszerzőinek",
 "Para estudiar": "A gyakorláshoz",
 "Para estudiar con calma": "Nyugodt gyakorláshoz",
 "Para estudiar con calma: {0} golpes/min": "Nyugodt gyakorláshoz: {0} ütés/ min",

@@ -344,6 +344,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Бубен, хлопки та удар на {0}.",
 "Para": "Для",
 "Para cantautoras y cantautores de todos los tiempos ·": "Для авторів-виконавців усіх часів ·",
+"Para cantautoras y cantautores de todos los tiempos": "Для авторів-виконавців усіх часів",
 "Para estudiar": "Для практики",
 "Para estudiar con calma": "Для спокійної практики",
 "Para estudiar con calma: {0} golpes/min": "Для спокійних тренувань: {0} ударів/ min",

@@ -344,6 +344,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Panderoa, txaloak eta ostikoka {0}.",
 "Para": "Izan ere",
 "Para cantautoras y cantautores de todos los tiempos ·": "Garai guztietako kantautoreentzat ·",
+"Para cantautoras y cantautores de todos los tiempos": "Garai guztietako kantautoreentzat",
 "Para estudiar": "Praktikatzeko",
 "Para estudiar con calma": "Lasai praktikatzeko",
 "Para estudiar con calma: {0} golpes/min": "Lasai praktikatzeko: {0} taupada/ min",

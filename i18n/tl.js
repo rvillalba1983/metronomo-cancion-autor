@@ -344,6 +344,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Tambourine, pumalakpak at sipa sa {0}.",
 "Para": "Para sa",
 "Para cantautoras y cantautores de todos los tiempos ·": "Para sa mang-aawit-songwriter sa lahat ng panahon ·",
+"Para cantautoras y cantautores de todos los tiempos": "Para sa mang-aawit-songwriter sa lahat ng panahon",
 "Para estudiar": "Para sa pagsasanay",
 "Para estudiar con calma": "Para sa kalmadong pagsasanay",
 "Para estudiar con calma: {0} golpes/min": "Para sa mahinahong pagsasanay: {0} beats/ min",

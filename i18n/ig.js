@@ -344,6 +344,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Tambourine, kụọ aka na igba na {0}.",
 "Para": "Maka",
 "Para cantautoras y cantautores de todos los tiempos ·": "Maka ndị na-agụ abụ mgbe niile ·",
+"Para cantautoras y cantautores de todos los tiempos": "Maka ndị na-agụ abụ mgbe niile",
 "Para estudiar": "Maka ime ihe",
 "Para estudiar con calma": "Maka omume dị jụụ",
 "Para estudiar con calma: {0} golpes/min": "Maka omume dị jụụ: {0} kua/ min",

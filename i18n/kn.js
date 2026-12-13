@@ -344,6 +344,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "ತಂಬೂರಿ, ಚಪ್ಪಾಳೆ ಮತ್ತು {0} ಮೇಲೆ ಒದೆಯಿರಿ.",
 "Para": "ಫಾರ್",
 "Para cantautoras y cantautores de todos los tiempos ·": "ಸಾರ್ವಕಾಲಿಕ ಗಾಯಕ-ಗೀತರಚನೆಕಾರರಿಗೆ ·",
+"Para cantautoras y cantautores de todos los tiempos": "ಸಾರ್ವಕಾಲಿಕ ಗಾಯಕ-ಗೀತರಚನೆಕಾರರಿಗೆ",
 "Para estudiar": "ಅಭ್ಯಾಸಕ್ಕಾಗಿ",
 "Para estudiar con calma": "ಶಾಂತ ಅಭ್ಯಾಸಕ್ಕಾಗಿ",
 "Para estudiar con calma: {0} golpes/min": "ಶಾಂತ ಅಭ್ಯಾಸಕ್ಕಾಗಿ: {0} ಬೀಟ್ಸ್/ min",

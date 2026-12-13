@@ -344,6 +344,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Tambourine, vỗ tay và đá vào {0}.",
 "Para": "Vì",
 "Para cantautoras y cantautores de todos los tiempos ·": "Dành cho ca sĩ-nhạc sĩ của mọi thời đại ·",
+"Para cantautoras y cantautores de todos los tiempos": "Dành cho ca sĩ-nhạc sĩ của mọi thời đại",
 "Para estudiar": "Để luyện tập",
 "Para estudiar con calma": "Để thực hành bình tĩnh",
 "Para estudiar con calma: {0} golpes/min": "Để luyện tập bình tĩnh: {0} nhịp/ min",

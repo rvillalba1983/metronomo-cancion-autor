@@ -344,6 +344,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "ပတ်သာ၊ လက်ခုပ်တီးပြီး {0} တွင် ကန်ပါ။",
 "Para": "အဘို့",
 "Para cantautoras y cantautores de todos los tiempos ·": "အချိန်တိုင်း အဆိုတော် တေးရေးဆရာများအတွက် ·",
+"Para cantautoras y cantautores de todos los tiempos": "အချိန်တိုင်း အဆိုတော် တေးရေးဆရာများအတွက်",
 "Para estudiar": "လေ့ကျင့်ရန်",
 "Para estudiar con calma": "စိတ်ငြိမ်အောင်လေ့ကျင့်ပါ။",
 "Para estudiar con calma: {0} golpes/min": "တည်တည်ငြိမ်ငြိမ် လေ့ကျင့်မှုအတွက်- {0} ကြိမ်/ min",

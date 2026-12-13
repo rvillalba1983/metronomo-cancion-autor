@@ -344,6 +344,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "タンバリン、拍手、キックで{0}を鳴らします。",
 "Para": "のために",
 "Para cantautoras y cantautores de todos los tiempos ·": "あらゆる時代のシンガーソングライターのために ·",
+"Para cantautoras y cantautores de todos los tiempos": "あらゆる時代のシンガーソングライターのために",
 "Para estudiar": "練習用",
 "Para estudiar con calma": "落ち着いた練習に",
 "Para estudiar con calma: {0} golpes/min": "落ち着いた練習の場合: {0}拍/ min",

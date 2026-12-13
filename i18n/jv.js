@@ -344,6 +344,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Rebana, keplok lan nyepak {0}.",
 "Para": "Kanggo",
 "Para cantautoras y cantautores de todos los tiempos ·": "Kanggo penyanyi-penulis lagu ing kabeh wektu ·",
+"Para cantautoras y cantautores de todos los tiempos": "Kanggo penyanyi-penulis lagu ing kabeh wektu",
 "Para estudiar": "Kanggo latihan",
 "Para estudiar con calma": "Kanggo latihan sing tenang",
 "Para estudiar con calma: {0} golpes/min": "Kanggo latihan sing tenang: {0} detak/ min",
