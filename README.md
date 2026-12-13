@@ -11,6 +11,7 @@ Hermano de: [Metrónomo flamenco](https://rvillalba1983.github.io/metronomo-flam
 - **Marcajes** por estilo: para estudiar, con voz (acompañar sin tapar la letra) y con banda. En todos hay además «Clic: solo el pulso», «Solo cajón» y «Golpes en la tapa».
 - **Tempo en bpm estándar**, como cualquier metrónomo: negra en 4/4, 3/4 y 2/4; blanca en la rumba; negra con puntillo en 6/8 y 12/8 (la figura sale junto al número).
 - **Instrumentos:** rasgueo ↓, rasgueo ↑, rasgueo apagado, bordón y bordón alterno (guitarra con las cuerdas apagadas: solo percusión, sin notas), golpe en la tapa, bombo, caja, aro, escobillas, charles, cajón grave y agudo, shaker, pandereta, palmas y chasquidos. Cada uno se puede cambiar por una grabación propia.
+- **Contar en voz alta** (opcional, apagado por defecto): una voz dice los números de cada pulso al ritmo, según cómo se cuenta el marcaje (bulerías 12, 1, 2…), más fuerte en los acentos. Habla en el idioma de la web.
 - **Tus marcajes** (editor sobre la rejilla), **secuencias por minutos** con plantillas (calentamiento, subida, escalera, compás en silencio, canción con estrofa y estribillo, estructura completa con banda), **modo visual**, cuenta de entrada, retraso para Bluetooth y control desde la pantalla bloqueada.
 
 ## Añadir un instrumento
