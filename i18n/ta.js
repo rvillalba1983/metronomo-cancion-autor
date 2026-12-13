@@ -344,6 +344,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "டம்ளரை, கைதட்டி உதைத்து {0}.",
 "Para": "க்கு",
 "Para cantautoras y cantautores de todos los tiempos ·": "எல்லா காலத்திலும் பாடகர்-பாடலாசிரியர்களுக்கு ·",
+"Para cantautoras y cantautores de todos los tiempos": "எல்லா காலத்திலும் பாடகர்-பாடலாசிரியர்களுக்கு",
 "Para estudiar": "பயிற்சிக்காக",
 "Para estudiar con calma": "அமைதியான பயிற்சிக்காக",
 "Para estudiar con calma: {0} golpes/min": "அமைதியான பயிற்சிக்கு: {0} பீட்ஸ்/ min",

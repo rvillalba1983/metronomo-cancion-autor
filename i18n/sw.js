@@ -344,6 +344,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Tambuurini, makofi na teke kwenye {0}.",
 "Para": "Kwa",
 "Para cantautoras y cantautores de todos los tiempos ·": "Kwa waimbaji-watunzi wa nyimbo wa nyakati zote ·",
+"Para cantautoras y cantautores de todos los tiempos": "Kwa waimbaji-watunzi wa nyimbo wa nyakati zote",
 "Para estudiar": "Kwa ajili ya kufanya mazoezi",
 "Para estudiar con calma": "Kwa mazoezi ya utulivu",
 "Para estudiar con calma: {0} golpes/min": "Kwa mazoezi tulivu: {0} midundo kwa min",

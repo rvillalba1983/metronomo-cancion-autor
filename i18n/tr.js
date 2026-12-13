@@ -344,6 +344,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Tef, alkışlar ve {0} a tekme atın.",
 "Para": "İçin",
 "Para cantautoras y cantautores de todos los tiempos ·": "Tüm zamanların şarkıcı-şarkı yazarları için ·",
+"Para cantautoras y cantautores de todos los tiempos": "Tüm zamanların şarkıcı-şarkı yazarları için",
 "Para estudiar": "Pratik yapmak için",
 "Para estudiar con calma": "Sakin pratik için",
 "Para estudiar con calma: {0} golpes/min": "Sakin egzersiz için: {0} vuruş/ min",

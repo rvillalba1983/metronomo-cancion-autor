@@ -344,6 +344,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Tambourine, pàtẹ́wọ́ àti tapá lórí {0}.",
 "Para": "Fun",
 "Para cantautoras y cantautores de todos los tiempos ·": "Fun awọn akọrin-akọrin ti gbogbo igba ·",
+"Para cantautoras y cantautores de todos los tiempos": "Fun awọn akọrin-akọrin ti gbogbo igba",
 "Para estudiar": "Fun adaṣe",
 "Para estudiar con calma": "Fun iwa ihuwasi",
 "Para estudiar con calma: {0} golpes/min": "Fun adaṣe idakẹjẹ: {0} lu / min",

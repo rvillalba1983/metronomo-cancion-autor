@@ -344,6 +344,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "አታሞ፣ ያጨበጭባል እና በ {0} ላይ ይምቱ።",
 "Para": "ለ",
 "Para cantautoras y cantautores de todos los tiempos ·": "ለሁሉም ጊዜ ዘማሪ-ዘፋኞች ·",
+"Para cantautoras y cantautores de todos los tiempos": "ለሁሉም ጊዜ ዘማሪ-ዘፋኞች",
 "Para estudiar": "ለመለማመድ",
 "Para estudiar con calma": "ለተረጋጋ ልምምድ",
 "Para estudiar con calma: {0} golpes/min": "ለተረጋጋ ልምምድ {0} ምቶች/ min",

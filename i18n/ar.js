@@ -344,6 +344,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "الدف والتصفيق والركلة على {0}.",
 "Para": "ل",
 "Para cantautoras y cantautores de todos los tiempos ·": "للمطربين وكتاب الأغاني في كل العصور ·",
+"Para cantautoras y cantautores de todos los tiempos": "للمطربين وكتاب الأغاني في كل العصور",
 "Para estudiar": "لممارسة",
 "Para estudiar con calma": "لممارسة الهدوء",
 "Para estudiar con calma: {0} golpes/min": "للتمرين الهادئ: {0} نبضة/ min",

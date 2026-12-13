@@ -344,6 +344,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Tamburiini, taputus ja potku {0}.",
 "Para": "Varten",
 "Para cantautoras y cantautores de todos los tiempos ·": "Kaikkien aikojen laulaja-lauluntekijöille ·",
+"Para cantautoras y cantautores de todos los tiempos": "Kaikkien aikojen laulaja-lauluntekijöille",
 "Para estudiar": "Harjoittelua varten",
 "Para estudiar con calma": "Rauhalliseen harjoitteluun",
 "Para estudiar con calma: {0} golpes/min": "Rauhallinen harjoitus: {0} lyöntiä/ min",

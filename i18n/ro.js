@@ -344,6 +344,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Tamburină, aplaudă și lovește pe {0}.",
 "Para": "Pentru",
 "Para cantautoras y cantautores de todos los tiempos ·": "Pentru compozitorii din toate timpurile ·",
+"Para cantautoras y cantautores de todos los tiempos": "Pentru compozitorii din toate timpurile",
 "Para estudiar": "Pentru exersare",
 "Para estudiar con calma": "Pentru o practică calmă",
 "Para estudiar con calma: {0} golpes/min": "Pentru antrenament calm: {0} bătăi/ min",

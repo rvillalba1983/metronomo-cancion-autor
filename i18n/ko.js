@@ -344,6 +344,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "탬버린, 박수 및 발차기 {0}.",
 "Para": "을 위한",
 "Para cantautoras y cantautores de todos los tiempos ·": "모든 시대의 싱어송라이터들을 위해 ·",
+"Para cantautoras y cantautores de todos los tiempos": "모든 시대의 싱어송라이터들을 위해",
 "Para estudiar": "연습을 위해",
 "Para estudiar con calma": "차분한 연습을 위해",
 "Para estudiar con calma: {0} golpes/min": "차분한 연습: {0} 비트/ min",

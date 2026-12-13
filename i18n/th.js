@@ -344,6 +344,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "แทมบูรีน ตบมือและเตะใส่ {0}",
 "Para": "สำหรับ",
 "Para cantautoras y cantautores de todos los tiempos ·": "สำหรับนักร้องนักแต่งเพลงตลอดกาล ·",
+"Para cantautoras y cantautores de todos los tiempos": "สำหรับนักร้องนักแต่งเพลงตลอดกาล",
 "Para estudiar": "สำหรับฝึกซ้อม",
 "Para estudiar con calma": "เพื่อการปฏิบัติธรรมอย่างสงบ",
 "Para estudiar con calma: {0} golpes/min": "เพื่อการฝึกสงบ: {0} ครั้ง/ min",

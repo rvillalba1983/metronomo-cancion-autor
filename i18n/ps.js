@@ -344,6 +344,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "تیمبورین، ټوپونه او په {0} کې ټک وکړئ.",
 "Para": "لپاره",
 "Para cantautoras y cantautores de todos los tiempos ·": "د هر وخت د سندرغاړو - سندرغاړو لپاره ·",
+"Para cantautoras y cantautores de todos los tiempos": "د هر وخت د سندرغاړو - سندرغاړو لپاره",
 "Para estudiar": "د تمرین لپاره",
 "Para estudiar con calma": "د آرام تمرین لپاره",
 "Para estudiar con calma: {0} golpes/min": "د آرام تمرین لپاره: {0} وهلونه / min",

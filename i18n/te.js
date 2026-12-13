@@ -344,6 +344,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "టాంబురైన్, చప్పట్లు కొట్టి, {0} పై తన్నండి.",
 "Para": "కోసం",
 "Para cantautoras y cantautores de todos los tiempos ·": "అన్ని కాలాల గాయనీ-గేయ రచయితల కోసం ·",
+"Para cantautoras y cantautores de todos los tiempos": "అన్ని కాలాల గాయనీ-గేయ రచయితల కోసం",
 "Para estudiar": "సాధన కోసం",
 "Para estudiar con calma": "ప్రశాంత సాధన కోసం",
 "Para estudiar con calma: {0} golpes/min": "ప్రశాంత అభ్యాసం కోసం: {0} బీట్స్/ min",

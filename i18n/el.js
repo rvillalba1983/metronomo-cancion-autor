@@ -344,6 +344,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Ντέφι, παλαμάκια και κλωτσιές στο {0}.",
 "Para": "Για",
 "Para cantautoras y cantautores de todos los tiempos ·": "Για τραγουδιστές-τραγουδοποιούς όλων των εποχών ·",
+"Para cantautoras y cantautores de todos los tiempos": "Για τραγουδιστές-τραγουδοποιούς όλων των εποχών",
 "Para estudiar": "Για εξάσκηση",
 "Para estudiar con calma": "Για ήρεμη εξάσκηση",
 "Para estudiar con calma: {0} golpes/min": "Για ήρεμη εξάσκηση: {0} beats/ min",

@@ -344,6 +344,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Tamburin, klappar och sparkar på {0}.",
 "Para": "För",
 "Para cantautoras y cantautores de todos los tiempos ·": "För singer-songwriters genom alla tider ·",
+"Para cantautoras y cantautores de todos los tiempos": "För singer-songwriters genom alla tider",
 "Para estudiar": "För att öva",
 "Para estudiar con calma": "För lugn träning",
 "Para estudiar con calma: {0} golpes/min": "För lugn träning: {0} slag/ min",

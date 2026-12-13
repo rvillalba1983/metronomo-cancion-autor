@@ -344,6 +344,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "手鼓、拍手并踢{0} 。",
 "Para": "为了",
 "Para cantautoras y cantautores de todos los tiempos ·": "献给历代歌手兼作曲家 ·",
+"Para cantautoras y cantautores de todos los tiempos": "献给历代歌手兼作曲家",
 "Para estudiar": "用于练习",
 "Para estudiar con calma": "为了平静的练习",
 "Para estudiar con calma: {0} golpes/min": "平静练习： {0}次/ min",

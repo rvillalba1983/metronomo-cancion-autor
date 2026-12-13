@@ -344,6 +344,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Rebana, tepuk tangan dan tendang {0}.",
 "Para": "Untuk",
 "Para cantautoras y cantautores de todos los tiempos ·": "Untuk penyanyi-penulis lagu sepanjang masa ·",
+"Para cantautoras y cantautores de todos los tiempos": "Untuk penyanyi-penulis lagu sepanjang masa",
 "Para estudiar": "Untuk berlatih",
 "Para estudiar con calma": "Untuk latihan yang tenang",
 "Para estudiar con calma: {0} golpes/min": "Untuk latihan yang tenang: {0} denyut/ min",

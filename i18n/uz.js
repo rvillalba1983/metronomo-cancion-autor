@@ -344,6 +344,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "{0} daf, qarsak chalish va tepish.",
 "Para": "Uchun",
 "Para cantautoras y cantautores de todos los tiempos ·": "Barcha davrlarning qo'shiqchi-qo'shiqchilari uchun ·",
+"Para cantautoras y cantautores de todos los tiempos": "Barcha davrlarning qo'shiqchi-qo'shiqchilari uchun",
 "Para estudiar": "Amaliyot uchun",
 "Para estudiar con calma": "Tinch amaliyot uchun",
 "Para estudiar con calma: {0} golpes/min": "Sokin mashq qilish uchun: {0} zarba/ min",

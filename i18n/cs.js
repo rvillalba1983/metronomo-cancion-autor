@@ -344,6 +344,7 @@ I18N.add({
 "Pandereta, palmas y bombo en el {0}.": "Tamburína, tleskání a kopání na {0}.",
 "Para": "Pro",
 "Para cantautoras y cantautores de todos los tiempos ·": "Pro zpěváky a skladatele všech dob ·",
+"Para cantautoras y cantautores de todos los tiempos": "Pro zpěváky a skladatele všech dob",
 "Para estudiar": "Na procvičování",
 "Para estudiar con calma": "Pro klidnou praxi",
 "Para estudiar con calma: {0} golpes/min": "Pro klidnou praxi: {0} úderů/ min",
