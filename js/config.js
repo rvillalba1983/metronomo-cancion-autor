@@ -41,6 +41,9 @@ window.MusicaApp = {
     "rasgueoArriba",
     "bombo",
     "caja"
-  ]
+  ],
+  "escenario": {
+    "nudillo": "guitarra"
+  }
 };
 window.MusicaApp.version = ((document.currentScript && document.currentScript.src) || '').split('v=')[1] || '1';
