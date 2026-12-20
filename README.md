@@ -25,7 +25,7 @@ En `js/marcajes.js`: `const miEstilo = E('miEstilo', pulsos, subdivision, [ ...m
 
 ## Supabase
 
-Comparte proyecto con el Metrónomo flamenco y el latino (y con Siguiente Capítulo: nunca se toca `auth.users`). Cada fila lleva su `web` (`supabase/webs.sql`); esta web usa `web = 'autor'`. Mientras ese SQL no esté ejecutado, esta web guarda todo en el navegador. Los SQL de `supabase/` son copia de los del flamenco y ya están ejecutados; el único nuevo es `webs.sql`.
+Comparte proyecto con el Metrónomo flamenco y el latino (y con Siguiente Capítulo: nunca se toca `auth.users`). Cada fila lleva su `web`; esta web usa `web = 'autor'`. Todo el SQL está en [musica-comun/supabase/](https://github.com/rvillalba1983/musica-comun/blob/main/supabase/README.md) (ya ejecutado) y la configuración en [docs/CONFIGURACION.md](docs/CONFIGURACION.md).
 
 ## Estructura
 
