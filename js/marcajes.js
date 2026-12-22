@@ -543,5 +543,106 @@
   function crearJaleador() { const f = () => null; f.reiniciar = () => {}; return f; }
   Object.defineProperty(FlamencoMarcajes, 'crearJaleador', { enumerable: false, value: crearJaleador });
 
+  // ---------- Marcajes complejos (22-dic, pedido de Lito): 4 más en cada estilo que tenía 4 o menos ----------
+  // Aquí solo van los golpes; nombres, descripciones y traducciones están en musica-comun/v1/metronomo/complejos.js.
+  if (global.MusicaComplejos) global.MusicaComplejos.poner(FlamencoMarcajes, {
+    bossa: [
+      ['cruzado',   { aro: 'X. .x .. x. .. x. .x ..', shaker: '.o o. oo .o oo .o o. oo' }],
+      ['tresvoces', { bordon: 'X. .. .x .. x. .. .x ..', rasgueoApagado: 'x. .x .. x. .. x. .x ..', shaker: 'xo xo xo xo xo xo xo xo' }],
+      ['contra',    { rasgueoApagado: '.x .. .x .x .. .x .x .o', bordon: 'X. .. .. .. x. .. .. ..', shaker: '.o .o .o .o .o .o .o .o' }],
+      ['redoble',   { bombo: 'X. .. .x .. X. .. .x ..', aro: 'x. .x .. x. .. x. xx xx', charles: 'xo xo xo xo xo xo .. ..' }],
+    ],
+    docePorOcho: [
+      ['tresdos',   { bordon: 'X.. x.. x.. x..', rasgueoApagado: 'X.x .x. x.x .x.' }],
+      ['relleno',   { bombo: 'X.. ..o x.. ..o', caja: '.oo xoo .oo xoo', charles: 'x.x x.x x.x x.x' }],
+      ['tresvoces', { bordon: 'X.. ..x x.. ...', rasgueoArriba: '.xo .xo .xo .xo', aro: '... x.. ... x..' }],
+      ['redoble',   { bombo: 'X.. ..o x.. ...', caja: '... x.. ... xxx', charles: 'xoo xoo xoo x..' }],
+    ],
+    zamba: [
+      ['tresdos',   { bombo: 'X. .. x. .. x. ..', rasgueoAbajo: 'X. .. .. x. .. ..' }],
+      ['dobles',    { bombo: 'Xo .. .. .. xo xo', aro: '.. xo xo xo .. ..' }],
+      ['relleno',   { bombo: 'X. .. .. .. x. x.', aro: '.o xo xo Xo .o .o', rasgueoArriba: '.. .. x. .. .. x.' }],
+      ['tresvoces', { bordon: 'X. .. .. .. x. ..', rasgueoApagado: '.. x. x. x. .. x.', bombo: 'x. .. .. .. .. x.' }],
+    ],
+    chacarera: [
+      ['tresdos',  { bombo: 'X. .. x. .. x. ..', rasgueoAbajo: 'X. .. .. x. .. ..' }],
+      ['relleno',  { bombo: 'X. .. x. x. .. x.', aro: '.o xo .o .o xo .o', rasgueoAbajo: 'x. .. .. x. .. ..' }],
+      ['completo', { bombo: 'X. .. x. x. .. x.', aro: '.o x. .o .o x. .o', rasgueoAbajo: 'X. .. .. x. .. ..', rasgueoArriba: '.. .x .. .. .x ..', palmaClara: '.. x. x. .. x. x.' }],
+      ['redoble',  { bombo: 'X. .. x. X. .. ..', aro: '.. x. .. xx xx xx', rasgueoAbajo: 'x. .. .. x. .. ..' }],
+    ],
+    trova: [
+      ['cruzado',   { bordon: 'X... ..x. x... ..x.', rasgueoArriba: '..xo x..o ..xo x..o' }],
+      ['dobles',    { bordon: 'Xo.. .... xo.. ....', rasgueoApagado: '.... xo.. .... xo..', shaker: '..o. ..o. ..o. ..o.' }],
+      ['cambiados', { rasgueoAbajo: 'X..x ..x. .x.. x.x.', bombo: 'x... .... x... ....', shaker: 'o.o. o.o. o.o. o.o.' }],
+      ['relleno',   { bombo: 'X... ..x. x... ....', aro: '.... x... .... x...', shaker: 'xooo xooo xooo xooo', nudillo: '..oo .o.o ..oo .o.o' }],
+    ],
+    milonga: [
+      ['cruzado',   { bordon: 'X..x ..x.', rasgueoArriba: '.oo. xo.o' }],
+      ['tresvoces', { bordon: 'X..x ..x.', nudillo: 'o.o. o.o.', rasgueoApagado: '.... x..x' }],
+      ['relleno',   { cajonBajo: 'X..x ..x.', cajonAgudo: '.oo. xo.o', shaker: 'o.o. o.o.' }],
+      ['redoble',   { cajonBajo: 'X..x ....', cajonAgudo: '.... xxxx', bordon: 'x..x ..x.' }],
+    ],
+    chanson: [
+      ['cruzado',   { escobilla: 'X. xo x. xo', rasgueoArriba: '.x .. .x ..' }],
+      ['cambiados', { rasgueoApagado: 'X. .x .. X.', escobilla: 'o. o. o. o.', bordon: 'x. .. x. ..' }],
+      ['contra',    { rasgueoArriba: '.x .o .x .X', bordon: 'X. .. .. ..', escobilla: '.o .o .o .o' }],
+      ['remate',    { rasgueoApagado: 'xo X. X. ..', rasgueoArriba: '.. .x .. ..', bordon: 'x. .. X. ..' }],
+    ],
+    pisoton: [
+      ['cruzado',  { bombo: 'X... X... X... X...', pandero: '.oxo .oxo .oxo .oxo' }],
+      ['relleno',  { bombo: 'X... X... X... X...', palmaClara: '.... X... .... X...', pandero: 'xoxo xoxo xoxo xoxo' }],
+      ['remate',   { bombo: 'X... X... X... ....', palmaClara: '..x. X.xx X... ....', pandero: 'x.x. x.xx x... ....' }],
+      ['redoble',  { bombo: 'X... X... X... X...', palmaClara: '.... X... .... Xxxx', pandero: 'o.x. o.x. o.x. xxxx' }],
+    ],
+    country: [
+      ['cruzado',   { bordon: 'X. .. x. ..', bordonAlto: '.. x. .. x.', rasgueoArriba: '.o .o .o .o' }],
+      ['cambiados', { rasgueoAbajo: 'X. .x .. X.', bordon: 'x. .. x. ..', escobilla: 'o. o. o. o.' }],
+      ['relleno',   { escobilla: 'xooo Xoxo xooo Xoxo', bombo: 'X... .... X... ....', bordonAlto: '.... .... x... ....' }],
+      ['redoble',   { bordon: 'X... .... x... ....', caja: '.... x... .... xxxx', escobilla: 'x.oo x.oo x.oo ....' }],
+    ],
+    medioTiempo: [
+      ['relleno',   { bombo: 'X... ...x ..x. ....', caja: '..o. .o.o X..o .oo.', charles: 'x.x. x.x. x.x. x.x.' }],
+      ['cambiados', { charles: 'X..x ..x. .x.. x.x.', bombo: 'X... .... ..x. ....', caja: '.... .... X... ....' }],
+      ['tresvoces', { bordon: 'X..x .... ..x. ....', chasquido: '.... .... X... ....', shaker: 'x.oo x.oo x.oo x.oo' }],
+      ['redoble',   { bombo: 'X... .... ..x. ....', caja: '.... .... X... xxxx', charles: 'x.x. x.x. x.x. ....', rasgueoAbajo: 'x... .... .... ....' }],
+    ],
+    offbeat: [
+      ['cruzado',  { rasgueoApagado: '.x .x .x .x', bordon: 'X. o. x. o.' }],
+      ['completo', { bombo: '.... .... X... ....', aro: '.... .... X... ...o', charles: 'x.oo x.oo x.oo x.oo', rasgueoApagado: '..x. ..x. ..x. ..xo', bordon: 'X..x ..x. .... x...' }],
+      ['remate',   { rasgueoApagado: '..x. ..xx X... ....', caja: '.... x.xx X... ....', bombo: 'X... x... X... ....' }],
+      ['redoble',  { bombo: 'X... x... X... x...', rasgueoApagado: '..x. ..x. ..x. ....', caja: '.... x... .... xxxx' }],
+    ],
+    habanera: [
+      ['cruzado',   { cajonBajo: 'X..x x...', cajonAgudo: '.oo. .oxo' }],
+      ['tresvoces', { bordon: 'X..x x.x.', escobilla: 'o.o. o.o.', rasgueoArriba: '..x. .x.x' }],
+      ['relleno',   { bombo: 'X..x x.x.', escobilla: 'xooo xooo', cajonAgudo: '.o.. .o.o' }],
+      ['redoble',   { bombo: 'X..x x...', caja: '..o. xxxx', rasgueoAbajo: 'x... x...' }],
+    ],
+    marcha: [
+      ['cruzado', { bombo: 'X... ...x X... ....', caja: '..oo x.o. ..oo x.oo' }],
+      ['dobles',  { bombo: 'Xo.. .... Xo.. ....', caja: '.... xo.. .... xo..', rasgueoAbajo: 'x... x... x... x...' }],
+      ['remate',  { caja: 'x.xx x.xx X... ....', bombo: 'X... x... X... ....', rasgueoAbajo: 'x... x... x... ....' }],
+      ['redoble', { bombo: 'X... .... X... ....', caja: '.... x.oo .... Xxxx', rasgueoAbajo: 'x... x... x... x...' }],
+    ],
+    cueca: [
+      ['tresdos',  { pandero: 'X. .. x. .. x. ..', bombo: 'X. .. .. x. .. ..' }],
+      ['relleno',  { bombo: 'X. .. .. .. x. ..', pandero: 'xo oo xo xo oo xo', palmaClara: '.. .. .. X. .. ..' }],
+      ['completo', { bombo: 'X. .. .. .. x. ..', pandero: 'xo o. xo xo o. xo', palmaClara: '.. .. x. X. .. x.', rasgueoAbajo: 'X. .. x. x. .. ..', rasgueoApagado: '.. x. .. .. x. x.' }],
+      ['remate',   { palmaClara: 'x. xx x. X. .. ..', bombo: 'X. .. x. X. .. ..', pandero: 'xo xo xx X. .. ..' }],
+    ],
+    pasodoble: [
+      ['cruzado', { bombo: 'X... .... x... ..x.', caja: '..oo x.oo ..oo x..o' }],
+      ['dobles',  { bombo: 'Xo.. .... xo.. ....', caja: '.... xo.. .... xo..', bordon: 'x... .... x... ....' }],
+      ['remate',  { caja: 'x.xx x.xx X... ....', bombo: 'X... x... X... ....', rasgueoAbajo: 'x... .... X... ....' }],
+      ['redoble', { bombo: 'X... .... x... ....', caja: '.... x.xx .... Xxxx', rasgueoAbajo: 'x... .... x... ....' }],
+    ],
+    jota: [
+      ['cruzado', { bordon: 'X. .x ..', pandero: '.o x. xo' }],
+      ['tresdos', { rasgueoAbajo: 'X. .x ..', pandero: 'x. x. x.' }],
+      ['relleno', { bombo: 'X... .... ....', pandero: 'xooo xoxo xoxo', rasgueoApagado: '.... x... x...' }],
+      ['redoble', { bombo: 'X... .... ....', pandero: 'X... x.x. xxxx', rasgueoAbajo: 'x... .... ....' }],
+    ],
+  });
+
   global.FlamencoMarcajes = FlamencoMarcajes;
 })(typeof window !== 'undefined' ? window : globalThis);
