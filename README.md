@@ -3,7 +3,7 @@
 Metrónomo web por estilos para componer, estudiar y tocar canción de autor de todos los tiempos: de la trova y la chanson al folk, la bossa y el pop acústico de hoy. Funciona en el navegador y se puede instalar como app (sin conexión).
 
 **Web:** https://rvillalba1983.github.io/metronomo-cancion-autor/
-Hermano de: [Metrónomo flamenco](https://rvillalba1983.github.io/metronomo-flamenco/)
+Hermano de: [Metrónomo flamenco](https://rvillalba1983.github.io/metronomo-flamenco/) · [Metrónomo latino](https://rvillalba1983.github.io/metronomo-latino/) · [Metrónomo de estilos](https://rvillalba1983.github.io/metronomo-estilos/)
 
 ## Qué hace
 
@@ -11,8 +11,9 @@ Hermano de: [Metrónomo flamenco](https://rvillalba1983.github.io/metronomo-flam
 - **Marcajes** por estilo: para estudiar, con voz (acompañar sin tapar la letra) y con banda. En todos hay además «Clic: solo el pulso», «Solo cajón» y «Golpes en la tapa».
 - **Tempo en bpm estándar**, como cualquier metrónomo: negra en 4/4, 3/4 y 2/4; blanca en la rumba; negra con puntillo en 6/8 y 12/8 (la figura sale junto al número).
 - **Instrumentos:** rasgueo ↓, rasgueo ↑, rasgueo apagado, bordón y bordón alterno (guitarra con las cuerdas apagadas: solo percusión, sin notas), golpe en la tapa, bombo, caja, aro, escobillas, charles, cajón grave y agudo, shaker, pandereta, palmas y chasquidos. Cada uno se puede cambiar por una grabación propia.
-- **Contar en voz alta** (opcional, apagado por defecto): una voz dice los números de cada pulso al ritmo, según cómo se cuenta el marcaje (bulerías 12, 1, 2…), más fuerte en los acentos. Habla en el idioma de la web.
+- **Contar en voz alta** (opcional, apagado por defecto): una voz dice los números de cada pulso al ritmo, según cómo se cuenta el marcaje más fuerte en los acentos. Habla en el idioma de la web.
 - **Tus marcajes** (editor sobre la rejilla), **secuencias por minutos** con plantillas (calentamiento, subida, escalera, compás en silencio, canción con estrofa y estribillo, estructura completa con banda), **modo visual**, cuenta de entrada, retraso para Bluetooth y control desde la pantalla bloqueada.
+- **Común a los cuatro metrónomos:** vista en círculo, en fila o en escenario (con los palitos), silencios al azar, «Revisa tu compás» con el micrófono, grabar en audio o en vídeo, descargar el ritmo en un archivo, reloj MIDI, compartir por enlace o QR, «Mi práctica», rutinas, cuaderno de alumnos y copia de seguridad. 62 idiomas.
 
 ## Añadir un instrumento
 
@@ -25,7 +26,7 @@ En `js/marcajes.js`: `const miEstilo = E('miEstilo', pulsos, subdivision, [ ...m
 
 ## Supabase
 
-Comparte proyecto con el Metrónomo flamenco y el latino (y con Siguiente Capítulo: nunca se toca `auth.users`). Cada fila lleva su `web`; esta web usa `web = 'autor'`. Todo el SQL está en [musica-comun/supabase/](https://github.com/rvillalba1983/musica-comun/blob/main/supabase/README.md) (ya ejecutado) y la configuración en [docs/CONFIGURACION.md](docs/CONFIGURACION.md).
+Comparte proyecto con los otros tres metrónomos (y con Siguiente Capítulo: nunca se toca `auth.users`). Cada fila lleva su `web`; esta web usa `web = 'autor'`. Todo el SQL está en [musica-comun/supabase/](https://github.com/rvillalba1983/musica-comun/blob/main/supabase/README.md) (ya ejecutado) y la configuración en [docs/CONFIGURACION.md](docs/CONFIGURACION.md).
 
 ## Estructura
 
